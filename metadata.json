@@ -1,0 +1,7 @@
+{
+  "name": "Voice AI Assistant",
+  "description": "A voice-interactive AI assistant using Web Speech API for recognition and synthesis, with visual audio feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
